@@ -1,0 +1,65 @@
+1. modules
+2. roles
+3. permissions
+
+4. ubigeos
+5. contacts
+6. users
+7. customers
+
+
+8. currencies
+
+9. services
+10. payouts
+11. contracts
+
+
+12. payment_tags
+13. payment_types
+14. payments
+
+
+15. institution_types
+16. institutions
+
+17. careers
+18. degrees
+19. investigation_types
+20. investigations
+
+21. projects
+22. orders
+23. deliverables
+24. conformities
+25. invoices
+26. deposits
+
+
+
+php artisan make:crud modules
+php artisan make:crud roles
+php artisan make:crud permissions
+php artisan make:crud ubigeos
+php artisan make:crud contacts
+php artisan make:crud users
+php artisan make:crud customers
+php artisan make:crud currencies
+php artisan make:crud services
+php artisan make:crud payouts
+php artisan make:crud contracts
+php artisan make:crud payment_tags
+php artisan make:crud payment_types
+php artisan make:crud payments
+php artisan make:crud institution_types
+php artisan make:crud institutions
+php artisan make:crud careers
+php artisan make:crud degrees
+php artisan make:crud investigation_types
+php artisan make:crud investigations
+php artisan make:crud projects
+php artisan make:crud orders
+php artisan make:crud deliverables
+php artisan make:crud conformities
+php artisan make:crud invoices
+php artisan make:crud deposits

@@ -1,0 +1,64 @@
+HOME - Dashboard
+-----------------
+► Graficos de ingresos
+► Graficos de egresos
+► Clientes nuevos por tiempo
+► Cantidad
+
+MODULO Seguridad
+-----------------
+► Gestionar Usuarios ✅
+► Gestionar Roles ✅
+► Gestionar Permisos ✅
+
+MODULO CRM
+-----------
+► Gestionar Contactos ✅
+
+MODULO Investigacion
+--------------------
+► Gestionar Servicios ✅
+► Contratos ✅
+► Pagos ✅
+► Gastos ✅
+► Reportes
+
+MODULO Proyectos
+-----------------
+► Gestionar Servicios
+► Pagos
+► Gastos
+► Reportes
+
+MODULO Configuracion
+---------------------
+► Carreras ✅
+► Grados ✅
+► Instituciones ✅
+► Tipos de Institución ✅
+► Tipos de Investigacion ✅
+► Monedas ✅
+► Tipos de pago ✅
+► Categorias de Pago ✅
+
+
+Servicios project orders en un solo datatable
+
+
+FACTORIES
+• Modulos (5)
+• Roles (2)
+• Permisos (10)
+• Contactos (4)
+• Usuarios (2)
+• Clientes (2)
+• Carreras (2)
+• Monedas (2)
+
+
+
+
+► Contacts:
+- Preguntar si es Persona o Empresa
+- Segun la opcion se habilitan los campos
+- Si dt-is_company es 0 es persona y si es 1 es empresa
